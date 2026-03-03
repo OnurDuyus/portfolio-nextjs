@@ -112,7 +112,7 @@ export default function Projects() {
             className="text-center mt-12"
           >
             <a
-              href="https://github.com/kullanici"
+              href="https://github.com/alexdemir"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-ghost inline-flex"
